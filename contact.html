@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ready Gates N' Go | Contacts</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* CONTACT PAGE */
+
+        body {
+            background: #fff8e7;
+            color: #650f20;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .navbar {
+            background: #fff8e7;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .navbar .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #650f20;
+            font-family: 'DM Serif Display', serif;
+            font-size: 22px;
+        }
+
+        .navbar .logo img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .navbar nav {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+
+        .navbar nav a {
+            color: #650f20;
+            text-decoration: none;
+            font-size: 13px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .navbar nav a:hover {
+            color: #a83e52;
+        }
+
+        .navbar nav a.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -7px;
+            width: 100%;
+            height: 2px;
+            background: #d5a84f;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact-section {
+            background: #650f20;
+            color: #fff8e7;
+            padding: 90px 7%;
+            min-height: 70vh;
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .eyebrow {
+            color: #d5a84f;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        .contact-section h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(42px, 6vw, 68px);
+            font-weight: normal;
+            margin: 20px 0;
+            color: #fff8e7;
+        }
+
+        .contact-intro {
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 700px;
+            margin-bottom: 55px;
+            color: #fff0db;
+        }
+
+       /* CONTACT CARDS */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.contact-item {
+    background: #fff8e7;
+    color: #650f20;
+    padding: 40px;
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+}
+
+.contact-icon {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.contact-item h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    color: #d5a84f;
+    margin: 0 0 20px 0;
+}
+
+.contact-item p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #650f20;
+    margin-bottom: 12px;
+}
+
+.contact-item a {
+    color: #650f20;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #d5a84f;
+    text-decoration: underline;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-item {
+        min-height: 220px;
+        padding: 30px;
+    }
+
+    .contact-item h3 {
+        font-size: 24px;
+    }
+}
+
+        .contact-item:hover {
+            border-color: #d5a84f;
+            transform: translateY(-4px);
+        }
+
+        .contact-item h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 24px;
+            font-weight: normal;
+            color: #d5a84f;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .contact-item p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: #fff8e7;
+        }
+
+        .contact-item a {
+            color: #fff8e7;
+            text-decoration: none;
+            transition: 0.3s;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a:hover {
+            color: #d5a84f;
+        }
+
+        .contact-icon {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #480b18;
+            color: #fff8e7;
+            padding: 25px 7%;
+            text-align: center;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 850px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .navbar {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-section {
+                padding: 60px 6%;
+            }
+
+            .navbar nav {
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .navbar .logo {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="Ready Gates N' Go Logo">
+            <span>Ready Gates N' Go</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="story.html">Our Story</a>
+            <a href="contact.html" class="active">Contacts</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+
+        <div class="contact-container">
+
+            <span class="eyebrow">GET IN TOUCH</span>
+
+            <h1>Contact Us</h1>
+
+            <p class="contact-intro">
+                Have questions or want to know more about Ready Gates N' Go?
+                Find us through the details below.
+            </p>
+
+
+            <div class="contact-grid">
+
+                <!-- LOCATION -->
+                <div class="contact-item">
+
+                    <div class="contact-icon">📍</div>
+
+                    <h3>Location</h3>
+
+                    <p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Garcia+College+of+Technology+Covered+Court+Osmena+Avenue+Estancia+Kalibo+Aklan+Philippines"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Garcia College of Technology, Inc., Covered Court,
+                            Osmeña Avenue, Estancia, Kalibo, Aklan, Philippines
+
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Garcia+College+of+Technology+Kalibo+Aklan"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            View on Google Maps →
+
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- CONTACT NUMBER -->
+                <div class="contact-item">
+
+                    <div class="contact-icon">📞</div>
+
+                    <h3>Contact Number</h3>
+
+                    <p>
+                        <a href="tel:+639104763249">
+
+                            (+63) 910 476 3249
+
+                        </a>
+                    </p>
+
+                    <p>
+                        Click the number to call us.
+                    </p>
+
+                </div>
+
+
+                <!-- SOCIAL MEDIA -->
+                <div class="contact-item">
+
+                    <div class="contact-icon">💌</div>
+
+                    <h3>Social Media</h3>
+
+                    <p>
+                        <a href="https://www.facebook.com/people/Ready-Gates-N-Go/61597200083077/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Facebook | Ready Gates N' Go
+
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://www.facebook.com/people/Ready-Gates-N-Go/61597200083077/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Instagram | @readygatesngo
+
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Ready Gates N' Go. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
